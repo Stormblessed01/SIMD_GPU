@@ -1,10 +1,10 @@
-# tiny-gpu
+# SIMD_GPU
 
 This project started as a hands-on way for me to learn how GPUs actually work at a low level. I wanted to move beyond high-level GPU programming and understand what happens underneath the abstractions: how threads are scheduled, how work is partitioned, how memory is accessed, and how a hardware pipeline turns instructions into computation.
 
 I built this as a small Verilog-based GPU skeleton to explore those ideas directly. It is not meant to be a full commercial GPU implementation, but rather a practical learning project that makes the architecture of GPU-style accelerators tangible and understandable.
 
-## Why I built it
+## Why a simple simd gpu?
 
 I was curious about the core ideas behind GPU execution models, especially the difference between software-level parallelism and the hardware structure that supports it. The goal was to get hands-on experience with:
 
